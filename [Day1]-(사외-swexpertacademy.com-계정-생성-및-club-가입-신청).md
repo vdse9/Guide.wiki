@@ -8,3 +8,4 @@
 ![image](https://github.com/vdse9/Guide/assets/135099069/8ed2cc4a-d7d4-4d8a-a8ce-9a04ebfc7ef8)
 
 4. 가입 신청 버튼 클릭 후 승인 대기
+![image](https://github.com/vdse9/Guide/assets/135099069/f942bf14-3a92-4455-b809-9e126078bb8f)
