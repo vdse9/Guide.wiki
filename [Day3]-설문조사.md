@@ -8,4 +8,4 @@
 
 [[Day3] Chat GPT](https://forms.gle/GPqKC8p5oxvocWqJA)
 
-TODO. 마무리 설문 update
+[Day3] 마무리 설문 URL은 Knox meeting을 통해서 배포 예정
