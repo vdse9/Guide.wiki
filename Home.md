@@ -19,3 +19,7 @@
 
 
 ***
+### Day3 ### 
+
+[[Day3][09:00 ~ 17:00] 도구별 & Day1~Day3 종합평가 설문조사](https://github.com/vdse9/Guide/wiki/%5BDay3%5D-%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC)
+
