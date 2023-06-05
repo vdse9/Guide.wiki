@@ -9,7 +9,7 @@
 
 [[Day1][10:00 ~ 17:00] 도구별 문제 List](https://github.com/vdse9/Guide/wiki/%5BDay1%5D-%EC%82%AC%EC%99%B8-SW-Expert-Academy-%EB%8F%84%EA%B5%AC%EB%B3%84-club)
 
-[[Day1][매시간 & 17:00 ~ 17:30] 도구별 설문조사](https://github.com/vdse9/Guide/wiki/%5BDay1%5D-%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC)
+[[Day1][매시간 & 17:00 ~ 17:30] 도구별 & Day1 마무리 설문조사](https://github.com/vdse9/Guide/wiki/%5BDay1%5D-%EC%84%A4%EB%AC%B8%EC%A1%B0%EC%82%AC)
 
 
 ***
