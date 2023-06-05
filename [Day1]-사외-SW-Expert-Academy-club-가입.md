@@ -1,0 +1,1 @@
+[1. AI 도구 없는 풀어야 하는 문제](https://swexpertacademy.com/main/talk/solvingClub/problemBoxDetail.do?solveclubId=AYh5rPcaHHkDFAT2&probBoxId=AYh56V_KHhUDFAT2&leftPage=1)
