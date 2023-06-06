@@ -1,7 +1,9 @@
 [공통 Github Copilot 가입](https://github.com/vdse9/Guide/blob/main/Manual/Github_Copilot%20Enable%20%EC%84%B8%ED%8C%85%20%EA%B0%80%EC%9D%B4%EB%93%9C.pptx)
 
 <IDE 별>
-![image](https://github.com/vdse9/Guide/assets/135099069/80cd6795-4f93-45de-96e1-d7c802f39bb8)
+
+
+![image](https://github.com/vdse9/Guide/assets/135099069/18f46053-e8c4-4150-9c2e-c2327c7427ed)
 
 
 [VS Code-Copilot](https://github.com/vdse9/Guide/blob/main/Manual/%5BVSCode%5D%20Copilot%20%EC%84%A4%EC%B9%98%EA%B0%80%EC%9D%B4%EB%93%9C.pptx)
