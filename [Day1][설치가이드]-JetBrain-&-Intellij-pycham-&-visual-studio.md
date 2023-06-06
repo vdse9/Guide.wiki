@@ -1,6 +1,6 @@
 [공통 Github Copilot 가입](https://github.com/vdse9/Guide/blob/main/Manual/Github_Copilot%20Enable%20%EC%84%B8%ED%8C%85%20%EA%B0%80%EC%9D%B4%EB%93%9C.pptx)
 
-<IDE 별>
+<IDE 1종 선택 - 지원 가능한 도구 확인>
 
 
 ![image](https://github.com/vdse9/Guide/assets/135099069/cdf4dc8c-3912-4c08-b5e1-cc47c7a4238f)
