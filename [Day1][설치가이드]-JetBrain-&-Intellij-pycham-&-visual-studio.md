@@ -3,7 +3,7 @@
 <IDE 1종 선택하여 Copilot, Code Whisperer 설치>
 
 
-![image](https://github.com/vdse9/Guide/assets/135099069/cdf4dc8c-3912-4c08-b5e1-cc47c7a4238f)
+![image](https://github.com/vdse9/Guide/assets/135099069/6838d722-a430-4509-a4b6-49bc7cd69237)
 
 
 
