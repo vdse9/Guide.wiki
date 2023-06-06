@@ -3,7 +3,8 @@
 <IDE 별>
 
 
-![image](https://github.com/vdse9/Guide/assets/135099069/18f46053-e8c4-4150-9c2e-c2327c7427ed)
+![image](https://github.com/vdse9/Guide/assets/135099069/cdf4dc8c-3912-4c08-b5e1-cc47c7a4238f)
+
 
 
 [VS Code-Copilot](https://github.com/vdse9/Guide/blob/main/Manual/%5BVSCode%5D%20Copilot%20%EC%84%A4%EC%B9%98%EA%B0%80%EC%9D%B4%EB%93%9C.pptx)
