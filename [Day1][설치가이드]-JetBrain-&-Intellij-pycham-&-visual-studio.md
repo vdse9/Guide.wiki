@@ -16,4 +16,5 @@
 [visual studio-Copilot Only](https://github.com/vdse9/Guide/blob/329369e0971005a69e5f20f548d49a2797daa130/Manual/copilot_visualStudio.pptx)
 
 Tabnine은 Tabnine 시간 전에 설치 시간 드릴 예정입니다. (시간 여유 있으신 분들은 미리 설치해주셔도 좋습니다.)
+
 [공지] 코드 생성 도구 평가 메일의 가이드 링크 참고
